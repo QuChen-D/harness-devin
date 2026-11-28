@@ -1,0 +1,5 @@
+# harness-devin bundle patch: one row. Behavior lives in index.js, defaults in config.
+- insert:
+    - id: harness-devin
+      name: harness-devin
+      config: {}
