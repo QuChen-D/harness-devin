@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Harness⇄Devin",
+    "description": "Hand the current reply to the local Devin CLI; the result comes back into the conversation for the agent to analyze.",
+    "detail": "docs/DETAIL.md"
+  }
+}
