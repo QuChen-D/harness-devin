@@ -1,0 +1,52 @@
+{
+  "name": "harness-devin",
+  "version": "0.1.0",
+  "description": "把当前对话里的任务交给本机 Devin CLI 执行，结果回到对话里由 AI 分析。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "devin",
+    "agent-bridge"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QuChen-D/harness-devin.git"
+  },
+  "homepage": "https://github.com/QuChen-D/harness-devin#readme",
+  "bugs": {
+    "url": "https://github.com/QuChen-D/harness-devin/issues"
+  }
+}
