@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Harness⇄Devin",
+    "description": "点一下把当前回答交给本机 Devin 执行，结果回到对话里由 AI 分析。",
+    "detail": "docs/DETAIL.md"
+  }
+}
